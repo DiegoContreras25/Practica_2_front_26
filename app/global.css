@@ -1,0 +1,41 @@
+:root {
+  --bg: #f6f7fb;
+  --text: #121212;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.siteHeader {
+  background: white;
+  border-bottom: 1px solid #eaeaea;
+  padding: 18px 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+.siteFooter {
+  margin-top: 26px;
+  padding: 18px 0;
+  border-top: 1px solid #eaeaea;
+  color: #666;
+}
